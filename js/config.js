@@ -16,7 +16,7 @@ window.SITE_CONFIG = {
     },
 
     investimento: {
-        valorTotalRiscado: "R$ 1.235,00",
+        valorTotalRiscado: "R$ 939,00",
         parcelamentoDestaque: "12x de R$ 25,55",
         precoAVista: "ou R$ 247,00 à vista"
     }
